@@ -3,7 +3,7 @@ You make a change of a file. In the meantime, the origin repo has been updated w
 
 ## `[rejected]` error after `git push` 
 
-WL-193-244:merging-exercise jeho$ git push  
+$ git push  
 To https://github.com/jehogit/merging-pulling-exercise.git  
  ! [rejected]        master -> master (fetch first)  
 error: failed to push some refs to 'https://github.com/jehogit/merging-pulling-exercise.git'  
@@ -18,7 +18,7 @@ Now you have only one option. The conflict should be resolved before you push it
 ## `CONFLICT` error after `git pull`
 Git will try to merge the changes. If there's a conflict, git will mark the lines and throw the following error:
 
-bash-3.2$ git pull  
+$ git pull  
 Auto-merging rainbow.md  
 CONFLICT (content): Merge conflict in rainbow.md  
 Automatic merge failed; fix conflicts and then commit the result.  
