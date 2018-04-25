@@ -62,8 +62,9 @@ Pull in first and resolve the conflict(s) on your own
 
 (1) Sync your forked repo to catch up all the changes the upstream repo has had; see https://help.github.com/articles/syncing-a-fork/    
 (2) Resolve the conflict(s)  
-(3) Push to the forked repo  
-(4) Create a Pull Request  
+(3) Save, add, and commit
+(4) Push to the forked repo  
+(5) Create a Pull Request   
 
 ### Let the instructor (maintainer) review the conflict
 
