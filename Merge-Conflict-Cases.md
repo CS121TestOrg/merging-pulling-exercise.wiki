@@ -17,4 +17,6 @@ Auto-merging rainbow.md
 CONFLICT (content): Merge conflict in rainbow.md  
 Automatic merge failed; fix conflicts and then commit the result.  
 
-Now open the file, rainbow.md, and see
+Now open the file, rainbow.md, and see the marks showing the lines conflicting
+
+
