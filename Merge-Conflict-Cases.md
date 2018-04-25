@@ -16,3 +16,5 @@ bash-3.2$ git pull
 Auto-merging rainbow.md  
 CONFLICT (content): Merge conflict in rainbow.md  
 Automatic merge failed; fix conflicts and then commit the result.  
+
+Now open the file, rainbow.md, and see
