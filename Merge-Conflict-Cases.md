@@ -1,5 +1,5 @@
-# Scenario 1
-You make a change of a file. In the meantime, the upstream repo (interdictor's repo) has been updated with the lines that conflict with your change. In this case, you cannot push the change to the upstream repo.
+# Scenario 1: When you have write access to origin 
+You make a change of a file. In the meantime, the origin repo has been updated with the lines that conflict with your change. In this case, you cannot push the change to origin.
 
 ## `[rejected]` error after `git push` 
 
