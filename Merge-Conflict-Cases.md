@@ -54,7 +54,7 @@ This is the CS70 case. Instructor has a upstream repo with write access only to 
 
 ## When the upstream has been updated and it's conflict with the student's version
 
-The merge request on GitHub will tell you that there's a conflict but you can still request.
+The merge request on GitHub will tell you that there's a conflict but you can still request. At this point, you can either resolve the conflict by yourself or let the instructor and maintainers review the conflict and give you feedback via issue.
 
 ### Resolve the conflict by yourself
 
