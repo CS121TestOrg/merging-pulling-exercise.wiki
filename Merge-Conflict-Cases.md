@@ -1,4 +1,7 @@
-## After git push 
+# Scenario 1
+You make a change of a file. In the meantime, the upstream repo (interdictor's repo) has been updated with the lines that conflict with your change. In this case, you cannot push the change to the upstream repo.
+
+## `[rejected]` error after `git push` 
 
 WL-193-244:merging-exercise jeho$ git push  
 To https://github.com/jehogit/merging-pulling-exercise.git  
@@ -10,7 +13,10 @@ hint: to the same ref. You may want to first integrate the remote changes
 hint: (e.g., 'git pull ...') before pushing again.  
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.  
 
-## After pull (another account)
+Now you have only one option. The conflict should be resolved before you push it to the upstream repo again. You have to pull in the updated file. 
+
+## `CONFLICT` error after `git pull`
+Git will try to merge the changes. If there's a conflict, git will mark the lines and throw the following error:
 
 bash-3.2$ git pull  
 Auto-merging rainbow.md  
@@ -39,4 +45,3 @@ Now open the file, rainbow.md, and see the marks showing the lines conflicting
 `## VIOLET`  
 
 `## Other`  
-
