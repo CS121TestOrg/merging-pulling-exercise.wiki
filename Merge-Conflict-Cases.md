@@ -50,7 +50,7 @@ You can resolve the conflict and try pushing it again.
 
 # Scenario 2: When you do not have write access
 
-This is the CS70 case. Instructor has a upstream repo with only write access to the instructor and maintainers. Students fork the repo and clone it to their local computer. They work on their cloned repo (local) and push the changes to the forked repo (remote). After they are pushed the changes to the forked repo, they can create a pull request to the instructor's (upstream) repo. 
+This is the CS70 case. Instructor has a upstream repo with write access only to the instructor and maintainers. Students fork the repo and clone it to their local computer. They work on their cloned repo (local) and push the changes to the forked repo (remote). After they are pushed the changes to the forked repo, they can create a pull request to the instructor's (upstream) repo. 
 
 ## When the upstream has been updated and it's conflict with the student's version
 
