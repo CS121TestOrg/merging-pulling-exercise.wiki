@@ -46,7 +46,7 @@ Now open the file, rainbow.md, and see the marks showing the lines conflicting
 
 `## Other`  
 
-You can resolve the conflict and try pushing it again.
+You can resolve the conflict and try pushing it again. The line before ====== is your line that is conflicting with the line below ======. Resolve the conflict. Now save, add, commit, and push it again. It should all be fine now.
 
 # Scenario 2: When you do not have write access
 
@@ -69,4 +69,3 @@ Pull in first and resolve the conflict(s) on your own
 
 (1) You can create a Pull Request. This will open an issue on the upstream repo's side. 
 (2) Wait for it to be reviewed by the instructor (maintainer)
-
