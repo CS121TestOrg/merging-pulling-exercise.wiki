@@ -47,3 +47,26 @@ Now open the file, rainbow.md, and see the marks showing the lines conflicting
 `## Other`  
 
 You can resolve the conflict and try pushing it again.
+
+# Scenario 2: When you do not have write access
+
+This is the CS70 case. Instructor has a upstream repo with only write access to the instructor. Students fork the repo and clone it to their local computer. They work on their cloned repo (local) and push the changes to the forked repo (remote). After they are pushed the changes to the forked repo, they can create a pull request to the instructor's (upstream) repo. 
+
+## When the upstream has been updated and it's conflict with the student's version
+
+The merge request on GitHub will tell you that there's a conflict but you can still request.
+
+### Resolve the conflict by yourself
+
+Pull in first and resolve the conflict(s) on your own
+
+(1) Sync your forked repo to catch up all the changes the upstream repo has had.
+(2) Resolve the conflict(s)
+(3) Push to the forked repo
+(4) Create a Pull Request
+
+### Let the instructor (maintainer) review the conflict
+
+(1) You can create a Pull Request. This will open an issue on the upstream repo's side. 
+(2) Wait for it to be reviewed by the instructor (maintainer)
+
