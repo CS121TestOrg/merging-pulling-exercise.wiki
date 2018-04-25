@@ -45,3 +45,5 @@ Now open the file, rainbow.md, and see the marks showing the lines conflicting
 `## VIOLET`  
 
 `## Other`  
+
+You can resolve the conflict and try pushing it again.
