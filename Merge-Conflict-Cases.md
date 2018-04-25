@@ -60,10 +60,10 @@ The merge request on GitHub will tell you that there's a conflict but you can st
 
 Pull in first and resolve the conflict(s) on your own
 
-(1) Sync your forked repo to catch up all the changes the upstream repo has had.
-(2) Resolve the conflict(s)
-(3) Push to the forked repo
-(4) Create a Pull Request
+(1) Sync your forked repo to catch up all the changes the upstream repo has had; see https://help.github.com/articles/syncing-a-fork/    
+(2) Resolve the conflict(s)  
+(3) Push to the forked repo  
+(4) Create a Pull Request  
 
 ### Let the instructor (maintainer) review the conflict
 
