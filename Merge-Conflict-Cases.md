@@ -19,4 +19,24 @@ Automatic merge failed; fix conflicts and then commit the result.
 
 Now open the file, rainbow.md, and see the marks showing the lines conflicting
 
+`# Colors of 121`  
+
+`## RED`  
+`<<<<<<< HEAD`  
+`Jeho Park`  
+`=======`  
+`@jehopark`  
+`>>>>>>> 037e1f4a702bc2b9027310f1a44f263c9955d998`  
+
+`## ORANGE`  
+
+`## YELLOW`  
+
+`## GREEN`  
+
+`## BLUE`  
+
+`## VIOLET`  
+
+`## Other`  
 
