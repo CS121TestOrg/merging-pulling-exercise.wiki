@@ -52,9 +52,9 @@ You can resolve the conflict and try pushing it again. The line before ====== is
 
 This is the CS70 case. Instructor has a upstream repo with write access only to the instructor and maintainers. Students fork the repo and clone it to their local computer. They work on their cloned repo (local) and push the changes to the forked repo (remote). After they pushed the changes to the forked repo, they can create a pull request to the instructor's (upstream) repo to make their changes to be added to the upstream repo. 
 
-## When the upstream has been updated and it's conflict with the student's version
+## When the upstream has been updated and it conflicts with the student's version
 
-The merge request on GitHub will tell you that there's a conflict but you can still request. At this point, you can either resolve the conflict by yourself or let the instructor and maintainers review the conflict and give you feedback via issue.
+The pull request on GitHub will tell you that there's a conflict but you can still request. At this point, you can either resolve the conflict(s) by yourself or let the instructor and maintainers review the conflict and give you feedback via issue.
 
 ### Resolve the conflict by yourself
 
@@ -68,5 +68,7 @@ Pull in first and resolve the conflict(s) on your own
 
 ### Let the instructor (maintainer) review the conflict
 
-(1) You can create a Pull Request. This will open an issue on the upstream repo's side. 
-(2) Wait for it to be reviewed by the instructor (maintainer)
+(1) You can still create a Pull Request. This will open an issue on the upstream repo's side. 
+(2) Wait for it to be reviewed by the instructor (maintainer).
+(3) When the instructor (maintainer) gives you feedback about how to resolve the conflict(s), change your file(s) accordingly.
+(4) [Would this change be applied to the current PR so the student doesn't have to do another PR?]
